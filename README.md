@@ -19,14 +19,18 @@ A Model Context Protocol (MCP) server that transforms natural language questions
 
 [![CI/CD Pipeline](https://github.com/4R9UN/mcp-kql-server/workflows/MCP%20KQL%20Server%20CI%2FCD%20Pipeline/badge.svg)](https://github.com/4R9UN/mcp-kql-server/actions)
 [![codecov](https://codecov.io/gh/4R9UN/mcp-kql-server/branch/main/graph/badge.svg)](https://codecov.io/gh/4R9UN/mcp-kql-server)
-[![Security Rating](https://img.shields.io/badge/security-A+-brightgreen.svg)](https://github.com/4R9UN/mcp-kql-server/security)
-[![Code Quality](https://img.shields.io/badge/code%20quality-A-brightgreen.svg)](https://github.com/4R9UN/mcp-kql-server)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/4R9UN/mcp-kql-server/blob/main/LICENSE)
+[![Glama](https://glama.ai/mcp/servers/4R9UN/mcp-kql-server/badges/score.svg)](https://glama.ai/mcp/servers/4R9UN/mcp-kql-server)
 
 [![MCP Python SDK](https://img.shields.io/badge/framework-MCP%20Python%20SDK-green.svg)](https://github.com/modelcontextprotocol/python-sdk)
 [![Azure Data Explorer](https://img.shields.io/badge/Azure-Data%20Explorer-orange.svg)](https://azure.microsoft.com/en-us/services/data-explorer/)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/4R9UN/mcp-kql-server/graphs/commit-activity)
 [![MCP Badge](https://lobehub.com/badge/mcp/4r9un-mcp-kql-server?style=for-the-badge)](https://lobehub.com/mcp/4r9un-mcp-kql-server)
 
+
+## Try it before you install
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/4R9UN/mcp-kql-server). You can browse its tools, check the quality score, and test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
 
 ## 🎬 Demo
 
